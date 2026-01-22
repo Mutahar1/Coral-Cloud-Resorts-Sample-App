@@ -1,4 +1,5 @@
 # Coral Cloud Resorts Sample App
+![Image Alt](https://github.com/Mutahar1/Coral-Cloud-Resorts-Sample-App/blob/ae4617d990cd08fe662c3275b4f8f114dec1a813/app-logo.png)
 
 ## Tech Stack
 
@@ -24,6 +25,7 @@ Salesforce developers often face challenges such as:
 **Coral Cloud Resorts** provides a working example that addresses these by demonstrating a full end-to-end setup in a clean, modular way. :contentReference[oaicite:2]{index=2}
 
 ## Features
+![Image Alt](https://github.com/Mutahar1/Coral-Cloud-Resorts-Sample-App/blob/ae4617d990cd08fe662c3275b4f8f114dec1a813/dc-setup-provisioning.png)
 
 - Realistic sample data and resort guest model
 - Agentforce Agent definitions and prompt templates
